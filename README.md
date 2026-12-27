@@ -1,4 +1,5 @@
-# RLTV OS · Turn a spare PC into a smart TV
+# RLTV OS Kangaroo Mobile PC iso available on the release page · 
+Kangaroo Mobile PC Info Link https://liliputing.com/kangaroo-plus-mini-pc-launches-for-170-with-twice-the-memory-storage/
 
 Plug a 64-bit Intel or AMD PC into your TV over HDMI. Boot RLTV from USB, scan the QR code on Home and use your phone as the remote. It runs in your phone’s browser. You can even type a search instead of picking letters with the D-pad.
 
