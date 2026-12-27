@@ -3,7 +3,7 @@ Kangaroo Mobile PC Info Link https://liliputing.com/kangaroo-plus-mini-pc-launch
 
 Plug a 64-bit Intel or AMD PC into your TV over HDMI. Boot RLTV from USB, scan the QR code on Home and use your phone as the remote. It runs in your phone’s browser. You can even type a search instead of picking letters with the D-pad.
 
-**[Try the interactive demo](https://rltv.rishabhslab.in/#demo)** · [Download 1.6.2 Stable](https://github.com/Rishabhbhasintopic/rltv-os/releases/tag/v1.6.2) · [Install from USB or in Proxmox](docs/INSTALL.md)
+**[Try the interactive demo](https://rltv.rishabhslab.in/#demo)** · [Download 1.6.2 Stable](https://github.com/hasmeni/rltv-os-kangaroo/releases) · [Install from USB or in Proxmox](docs/INSTALL.md)
 
 [![RLTV OS 1.6.2 Stable. A mini PC connected to a television. Open the interactive launcher demo.](docs/rltv-preview.jpg)](https://rltv.rishabhslab.in/#demo)
 
@@ -24,7 +24,7 @@ RLTV uses Debian 13 and a React launcher. The project code is [MIT licensed](LIC
 
 Use the [browser demo](https://rltv.rishabhslab.in/#demo) to explore the launcher with the arrow keys. The demo uses sample content. To test playback on your hardware, use a spare x86-64 PC with at least 2 GB of RAM.
 
-1. Download the [1.6.2 amd64 ISO](https://github.com/Rishabhbhasintopic/rltv-os/releases/download/v1.6.2/RL-TV-OS-1.6.2-amd64.iso) and [verify its checksum](docs/INSTALL.md#check-your-download).
+1. Download the [1.6.2 Kangaroo amd64 ISO](https://github.com/hasmeni/rltv-os-kangaroo/releases/download/kangaroo/RL-TV-OS-1.6.2-kangaroo-amd64.iso) and [verify its checksum](docs/INSTALL.md#check-your-download).
 2. Follow the [USB guide](docs/INSTALL.md#make-a-bootable-usb) and boot the live session. **Flashing erases the USB drive. Back up the target disk before installing.**
 3. Connect your phone to the same trusted network as the TV and scan the code on Home. [Watch the phone remote in 30 seconds](https://www.youtube.com/shorts/TavB8YGLOfo) or [read the pairing guide](https://rltv.rishabhslab.in/watch/phone-remote/).
 
